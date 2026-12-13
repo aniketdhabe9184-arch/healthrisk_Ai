@@ -1,0 +1,3 @@
+Audit: uploaded diabetes and hypertension pickle files have identical MD5 hashes.
+The notebook's hypertension block does not set y=df['hypertension'] and saves xgb_model.
+Corrected hypertension holdout accuracy: 0.920385
